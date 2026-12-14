@@ -1,0 +1,13 @@
+
+[project]
+name = "advanced-password-strength-checker"
+version = "1.0.0"
+description = "A Python password strength checker using zxcvbn and additional security checks."
+requires-python = ">=3.10"
+
+dependencies = [
+    "zxcvbn==4.4.28"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
